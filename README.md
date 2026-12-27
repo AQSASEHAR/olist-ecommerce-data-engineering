@@ -249,6 +249,9 @@ Created 20 DAX measures, including:
 - Total Products
 - Total Sellers
 
+  <img width="1544" height="897" alt="image" src="https://github.com/user-attachments/assets/216e210e-559a-4aac-9a81-4a3373585a6e" />
+
+
 ## Power BI Dashboards
 
 Developed three report pages.
