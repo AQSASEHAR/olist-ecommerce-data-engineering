@@ -210,6 +210,9 @@ The five notebook activities execute sequentially using On Success dependencies:
 
 The notebooks use overwrite-based batch processing to support full-refresh execution without appending duplicate output records.
 
+<img width="1829" height="893" alt="image" src="https://github.com/user-attachments/assets/b254bea3-85d6-42de-9cb8-236aabc76995" />
+
+
 ## Power BI Semantic Model
 
 Semantic model: `Ecommerce_Star_Schema_Model`
