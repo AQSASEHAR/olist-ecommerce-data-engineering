@@ -268,6 +268,8 @@ Includes:
 - Payment Method Distribution
 - Top 10 Sellers by Sales
 - Year and Customer State slicers
+<img width="1805" height="923" alt="image" src="https://github.com/user-attachments/assets/cfe8bd83-7e3a-4349-89c3-da4f61c9b2d9" />
+
 
 ### 2. Customer & Product Analytics
 
@@ -282,6 +284,9 @@ Includes:
 - Sales by Product Category
 - Customers by State
 
+  <img width="1780" height="899" alt="image" src="https://github.com/user-attachments/assets/11da44e3-d576-4805-8622-d87ed698398e" />
+
+
 ### 3. Delivery & Reviews Analytics
 
 Includes:
@@ -294,6 +299,8 @@ Includes:
 - Orders by Status
 - Orders by Actual Delivery Days
 - Customer Reviews by Rating
+
+<img width="1648" height="836" alt="image" src="https://github.com/user-attachments/assets/d10dfea7-b9b6-452a-80e1-50d2bcff007b" />
 
 ## Key Business Insights
 
