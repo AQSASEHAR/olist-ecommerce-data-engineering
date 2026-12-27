@@ -147,9 +147,6 @@ Created six analytical tables to support business reporting.
 
 The analytical layer supports sales, customer, product, seller, and delivery performance analysis.
 
-<img width="1919" height="951" alt="image" src="https://github.com/user-attachments/assets/e81f416b-db9d-4404-8ff6-11ac3dd7738b" />
-
-
 ### 4. Gold Star Schema — Dimensional Modeling
 
 Notebook: `NB_04_Gold_Star_Schema`
@@ -194,6 +191,8 @@ The framework checks:
 The checks cover 14 analytical and dimensional tables.
 
 **Validation result: ALL DATA QUALITY CHECKS PASSED.**
+
+<img width="1919" height="951" alt="image" src="https://github.com/user-attachments/assets/e81f416b-db9d-4404-8ff6-11ac3dd7738b" />
 
 Optional delivery-related dates are allowed to be NULL when an order has not reached that delivery stage.
 
